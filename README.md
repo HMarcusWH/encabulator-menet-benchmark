@@ -125,5 +125,10 @@ scripts/       recheck_offline.py, count_calls.py, fetch_menet_anc.sh (+ SHA-256
 
 - The Theorem 1.3, k = 3 SAT sample (`ramsey/results/k3_*.jsonl`) was still running when this was committed; see
   report §2.1 for the numbers at that time. Undecided cases are listed there, not counted as confirmations.
-- No licence has been chosen for this repository yet. The bridge modules in `encabulator/lean/bridge/` are Apache-2.0,
-  as in the Encabulator repository.
+
+## Licence
+
+Apache License 2.0; see `LICENSE`. This covers the repository's own content. Menet's files, which
+`scripts/fetch_menet_anc.sh` downloads from arXiv, are not part of the repository and are not covered. The bridge
+modules in `encabulator/lean/bridge/` come from the Encabulator repository under the same licence, with its
+`NOTICE` alongside them.
