@@ -123,8 +123,8 @@ scripts/       recheck_offline.py, count_calls.py, fetch_menet_anc.sh (+ SHA-256
 
 ## Status
 
-- The Theorem 1.3, k = 3 SAT sample (`ramsey/results/k3_*.jsonl`) was still running when this was committed; see
-  report §2.1 for the numbers at that time. Undecided cases are listed there, not counted as confirmations.
+- The Theorem 1.3, k = 3 SAT sample (`ramsey/results/k3_*.jsonl`) is complete; undecided cases are listed in
+  report §2.1, not counted as confirmations.
 
 ## Licence
 

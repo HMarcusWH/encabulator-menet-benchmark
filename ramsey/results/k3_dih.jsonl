@@ -72,3 +72,4 @@
 {"group": "dih", "orders": [5, 5, 5], "H": ["UUU", "UUV", "UUU"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 0.4}
 {"group": "dih", "orders": [5, 5, 5], "H": ["UUU", "UUU", "UUU"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 0.1}
 {"group": "dih", "orders": [5, 5, 5], "H": ["UUV", "UUU", "UUU"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 0.4}
+{"group": "dih", "orders": [5, 5, 5], "H": ["UUV", "UUV", "UUU"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 166.7}

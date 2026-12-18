@@ -102,10 +102,10 @@ There are no ancillary files. Everything below is our own SAT encoding of Γ_cyc
   - 157 are confirmed exactly.
   - 1 is undecided: (S_5, S_5, M_8), predicted 13. Its witness at 12 is verified, but the solver did not prove UNSAT at 13 within 300 s. The upper bound in that case is the paper's floor-counting argument, which is hard for CDCL.
   - **0 disagreements.**
-- **Theorem 1.3, k = 3** (partial; the run was still going when this was written; logged per case to `ramsey/results/k3_*.jsonl`). The sample is up to 6 random class triples for each order triple from 2–5, cyclic and dihedral: 85 cyclic and 75 dihedral cases in all.
-  - Finished so far: 79 cyclic and 74 dihedral. 141 are confirmed exactly.
-  - 12 are undecided: orders (4,5,5), predicted 9: cyclic VU/UVU/UVU, cyclic VU/UUU/UUU, cyclic UU/UUV/UVU, cyclic UU/UVU/UVU, cyclic VU/UUU/UUV, cyclic UV/UVU/UUV, dihedral UU/UVU/UVU, dihedral UV/UUU/UUU, dihedral UV/UUU/UVU, dihedral UV/UVU/UVU; orders (5,5,5), predicted 11: dihedral UUV/UVU/UUU, dihedral UVU/UVU/UVU. Their witnesses one below the predicted value are verified, but UNSAT at the predicted value did not finish within 300 s.
-  - **0 disagreements.** The remaining cases are the hardest triples, (4,5,5) and (5,5,5).
+- **Theorem 1.3, k = 3** (complete; logged per case to `ramsey/results/k3_*.jsonl`). The sample is up to 6 random class triples for each order triple from 2–5, cyclic and dihedral: 85 cyclic and 75 dihedral cases in all.
+  - Finished: 85 cyclic and 75 dihedral. 144 are confirmed exactly.
+  - 16 are undecided: orders (4,5,5), predicted 9: cyclic VU/UVU/UVU, cyclic VU/UUU/UUU, cyclic UU/UUV/UVU, cyclic UU/UVU/UVU, cyclic VU/UUU/UUV, cyclic UV/UVU/UUV, dihedral UU/UVU/UVU, dihedral UV/UUU/UUU, dihedral UV/UUU/UVU, dihedral UV/UVU/UVU; orders (5,5,5), predicted 11: cyclic UVU/VUU/VUU, cyclic UUV/VUU/VUU, cyclic UVU/VUU/UVU, cyclic UUV/VUU/UVU, dihedral UUV/UVU/UUU, dihedral UVU/UVU/UVU. Their witnesses one below the predicted value are verified, but UNSAT at the predicted value did not finish within 300 s.
+  - **0 disagreements.**
 
 ### 2.2 Problem 5.1 — several nested matchings
 

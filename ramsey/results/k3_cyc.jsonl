@@ -77,3 +77,9 @@
 {"group": "cyc", "orders": [4, 5, 5], "H": ["UU", "UVU", "UVU"], "pred": 9, "R": null, "witness_ok": true, "seconds": 300.1}
 {"group": "cyc", "orders": [4, 5, 5], "H": ["VU", "UUU", "UUV"], "pred": 9, "R": null, "witness_ok": true, "seconds": 300.1}
 {"group": "cyc", "orders": [4, 5, 5], "H": ["UV", "UVU", "UUV"], "pred": 9, "R": null, "witness_ok": true, "seconds": 300.1}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UVU", "VUU", "VUU"], "pred": 11, "R": null, "witness_ok": true, "seconds": 300.2}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UUV", "VUU", "VUU"], "pred": 11, "R": null, "witness_ok": true, "seconds": 300.2}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UVU", "VUU", "UVU"], "pred": 11, "R": null, "witness_ok": true, "seconds": 300.2}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UUU", "UUU", "UUV"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 3.9}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UUV", "VUU", "UVU"], "pred": 11, "R": null, "witness_ok": true, "seconds": 300.2}
+{"group": "cyc", "orders": [5, 5, 5], "H": ["UUU", "UUU", "UVU"], "pred": 11, "R": 11, "witness_ok": true, "seconds": 2.6}
