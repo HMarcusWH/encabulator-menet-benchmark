@@ -1,0 +1,19 @@
+Generated 1 non-isomorphic graphs on n = 1 vertices.
+Generated 2 non-isomorphic graphs on n = 2 vertices.
+Generated 4 non-isomorphic graphs on n = 3 vertices.
+Generated 11 non-isomorphic graphs on n = 4 vertices.
+Generated 34 non-isomorphic graphs on n = 5 vertices.
+Generated 156 non-isomorphic graphs on n = 6 vertices.
+  [OK] n = 1: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 1 graphs.
+  [OK] n = 2: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 2 graphs.
+  [OK] n = 3: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 4 graphs.
+  [OK] n = 4: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 11 graphs.
+  [OK] n = 5: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 34 graphs.
+  [OK] n = 6: Der, QDer, Cent, QCent, Comm (F_10007) & Der, QDer (F_2) verified on all 156 graphs.
+  [OK] n = 1: Bider, Bider+, Bider- (F_10007) & Bider (F_2) verified on all 1 graphs.
+  [OK] n = 2: Bider, Bider+, Bider- (F_10007) & Bider (F_2) verified on all 2 graphs.
+  [OK] n = 3: Bider, Bider+, Bider- (F_10007) & Bider (F_2) verified on all 4 graphs.
+  [OK] n = 4: Bider, Bider+, Bider- (F_10007) & Bider (F_2) verified on all 11 graphs.
+  [OK] n = 5: Bider, Bider+, Bider- (F_10007) & Bider (F_2) verified on all 34 graphs.
+
+ALL CHECKS PASSED in 35.39s (208 graphs for linear ops, 52 graphs for biderivations).

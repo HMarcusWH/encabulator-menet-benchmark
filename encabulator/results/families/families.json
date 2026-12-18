@@ -1,0 +1,514 @@
+{
+ "path P_n Der": {
+  "family": "path P_n",
+  "op": "Der",
+  "n": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dims_checker": [
+   20,
+   29,
+   40,
+   53,
+   68,
+   85
+  ],
+  "dims_menet": [
+   20,
+   29,
+   40,
+   53,
+   68,
+   85
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "20",
+     "29",
+     "40"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "104",
+     "125",
+     "148",
+     "173"
+    ]
+   }
+  },
+  "menet_next": [
+   104,
+   125,
+   148,
+   173
+  ]
+ },
+ "path P_n QCent": {
+  "family": "path P_n",
+  "op": "QCent",
+  "n": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "dims_checker": [
+   22,
+   37,
+   56,
+   79,
+   106,
+   137
+  ],
+  "dims_menet": [
+   22,
+   37,
+   56,
+   79,
+   106,
+   137
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "22",
+     "37",
+     "56"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "172",
+     "211",
+     "254",
+     "301"
+    ]
+   }
+  },
+  "menet_next": [
+   172,
+   211,
+   254,
+   301
+  ]
+ },
+ "cycle C_n Der": {
+  "family": "cycle C_n",
+  "op": "Der",
+  "n": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dims_checker": [
+   30,
+   42,
+   56,
+   72,
+   90,
+   110
+  ],
+  "dims_menet": [
+   30,
+   42,
+   56,
+   72,
+   90,
+   110
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "30",
+     "42",
+     "56"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "132",
+     "156",
+     "182",
+     "210"
+    ]
+   }
+  },
+  "menet_next": [
+   132,
+   156,
+   182,
+   210
+  ]
+ },
+ "cycle C_n QCent": {
+  "family": "cycle C_n",
+  "op": "QCent",
+  "n": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "dims_checker": [
+   51,
+   73,
+   99,
+   129,
+   163,
+   201
+  ],
+  "dims_menet": [
+   51,
+   73,
+   99,
+   129,
+   163,
+   201
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "51",
+     "73",
+     "99"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "243",
+     "289",
+     "339",
+     "393"
+    ]
+   }
+  },
+  "menet_next": [
+   243,
+   289,
+   339,
+   393
+  ]
+ },
+ "star K_{1,n-1} Der": {
+  "family": "star K_{1,n-1}",
+  "op": "Der",
+  "n": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dims_checker": [
+   13,
+   25,
+   41,
+   61,
+   85,
+   113
+  ],
+  "dims_menet": [
+   13,
+   25,
+   41,
+   61,
+   85,
+   113
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "13",
+     "25",
+     "41"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "145",
+     "181",
+     "221",
+     "265"
+    ]
+   }
+  },
+  "menet_next": [
+   145,
+   181,
+   221,
+   265
+  ]
+ },
+ "star K_{1,n-1} QCent": {
+  "family": "star K_{1,n-1}",
+  "op": "QCent",
+  "n": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "dims_checker": [
+   11,
+   22,
+   37,
+   56,
+   79,
+   106
+  ],
+  "dims_menet": [
+   11,
+   22,
+   37,
+   56,
+   79,
+   106
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 3,
+    "coefficients": [
+     "1",
+     "-3",
+     "3"
+    ],
+    "seed": [
+     "11",
+     "22",
+     "37"
+    ],
+    "equalities_checked": 3
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "137",
+     "172",
+     "211",
+     "254"
+    ]
+   }
+  },
+  "menet_next": [
+   137,
+   172,
+   211,
+   254
+  ]
+ },
+ "complete K_n Der": {
+  "family": "complete K_n",
+  "op": "Der",
+  "n": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "dims_checker": [
+   18,
+   40,
+   75,
+   126
+  ],
+  "dims_menet": [
+   18,
+   40,
+   75,
+   126
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 2,
+    "coefficients": [
+     "-117/50",
+     "366/125"
+    ],
+    "seed": [
+     "18",
+     "40"
+    ],
+    "equalities_checked": 2
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "48357/250",
+     "4242456/15625",
+     "2674849959/7812500",
+     "179267947497/488281250"
+    ]
+   }
+  },
+  "menet_next": [
+   196,
+   288,
+   405,
+   550
+  ]
+ },
+ "complete K_n QCent": {
+  "family": "complete K_n",
+  "op": "QCent",
+  "n": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "dims_checker": [
+   19,
+   61,
+   151,
+   316
+  ],
+  "dims_menet": [
+   19,
+   61,
+   151,
+   316
+  ],
+  "fit": {
+   "isError": false,
+   "result": {
+    "status": "proposed",
+    "scope": "sample_only",
+    "order": 2,
+    "coefficients": [
+     "-1175/284",
+     "1069/284"
+    ],
+    "seed": [
+     "19",
+     "61"
+    ],
+    "equalities_checked": 2
+   }
+  },
+  "forecast": {
+   "isError": false,
+   "result": {
+    "status": "conditional",
+    "scope": "supplied_law_and_seed",
+    "terms": [
+     "160379/284",
+     "65995951/80656",
+     "17031199319/22906304",
+     "-3816496776689/6505390336"
+    ]
+   }
+  },
+  "menet_next": [
+   589,
+   1009,
+   1621,
+   2476
+  ]
+ }
+}

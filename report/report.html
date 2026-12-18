@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Encabulator × Menet: reproducibility benchmark and first extensions</title>
+<meta name="claude:search" content="A research report that reproduces two arXiv papers by Julien Menet and coauthors (graph Lie algebras; cyclic and dihedral Ramsey numbers) with Lean, exact computation, SAT search and the Riemann Encabulator MCP tools. It lists verified results, certified counterexamples, new partial theorems and an honest capability assessment, with tables and one chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#ededea);--mute:light-dark(#55554f,#a8a8a2);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#c4c4bf,#3c3c39);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere;font-size:.92em}html{scroll-padding-top:72px}
+header{background:var(--plane)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding-block:40px 36px;align-items:center}
+@media(max-width:900px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+h1{font-weight:500;font-size:clamp(30px,3.6vw,44px);line-height:1.05;margin:0 0 18px}
+.lede{font-size:17px;max-width:62ch}
+.lede b{font-weight:700}
+figure{margin:0}figcaption{font-size:13.5px;color:var(--mute);margin-top:6px}
+svg{width:100%;display:block}
+.grid{stroke:var(--line);stroke-width:1}.tick{fill:var(--mute);font-size:13px}.axis{fill:var(--ink);font-size:13.5px}
+.base{fill:none;stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 5}
+.fj{fill:none;stroke:var(--ink);stroke-width:2.5}
+.enc{fill:none;stroke:var(--mute);stroke-width:1.5}.encdot{fill:var(--bg);stroke:var(--mute);stroke-width:2}
+.sat{fill:var(--hi);stroke:#111;stroke-width:2}
+.lab{fill:var(--ink);font-size:13.5px}.lab.strong{font-weight:700}.lab.small{fill:var(--mute)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-block:12px;white-space:nowrap}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14.5px}nav a:hover{text-decoration:underline}
+@media(max-width:900px){nav{position:static}}
+main .wrap{padding-block:24px 64px}
+main .wrap > *{max-width:900px}
+main .wrap > .scroll{max-width:1100px}
+h2{font-weight:500;font-size:clamp(24px,2.6vw,32px);line-height:1.15;margin:56px 0 12px;padding-top:18px;border-top:2px solid var(--ink)}
+h3{font-weight:700;font-size:18px;margin:32px 0 8px}
+a{color:inherit}
+table{border-collapse:collapse;margin:14px 0 20px;font-size:15px;min-width:min(100%,560px)}
+th,td{border-bottom:1px solid var(--line);padding:7px 12px 7px 0;text-align:left;vertical-align:top}
+th{font-weight:700;border-bottom:2px solid var(--ink)}
+hr{border:0;margin:0}
+li{margin:4px 0}
+@media(max-width:600px){table{font-size:13px}}
+</style></head><body>
+<header><div class="wrap">
+<div><h1>Encabulator × Menet: reproducibility benchmark and first extensions</h1>
+<p class="lede">Both papers reproduce. The Lean library is clean and every SAT check agrees with the theorems. The new mathematics is a characteristic-2 Lean extension of the Lie-algebra dictionary, a closed form for Problem 5.1 when every order is 4, and <b>certified counterexamples showing that caterpillars do not always behave like stars</b> in Problem 5.3, together with a partial theorem saying exactly where they can. Drilled over both papers, the Encabulator reproduces Menet's formulas on every graph with up to 5 vertices and isolates exactly where characteristic 2 and parity matter. <b>686 of its Lean exports compile against its pinned Mathlib.</b> It certifies instances, not general theorems, and found none of the Ramsey extensions.</p></div>
+<figure><svg id="chart" role="img" aria-label="Ramsey number of l nested 4-matchings: SAT values on the FJVW staircase; the Encabulator recurrence fit diverges"></svg><figcaption>R_cyc of ℓ nested 4-matchings. Every SAT value lies on the Fabila-Monroy–Jonsson–Valtr–Wood staircase. The Encabulator's recurrence fit on ℓ ≤ 6 was flagged “sample only” and is refuted at ℓ = 7.</figcaption></figure>
+</div></header>
+<nav><div class="wrap"><a href="#summary">Summary</a><a href="#1-arxiv-2612-26226-menet-the-vicinal-pre">Lie-algebra paper</a><a href="#2-arxiv-2611-26896-damnjanovi-furmanov-m">Ramsey paper</a><a href="#3-the-encabulator-drill-everything-it-pr">Encabulator drill</a><a href="#4-files">Files</a><a href="#5-honest-capability-report-the-encabulat">Encabulator verdict</a><a href="#6-suggested-next-steps">Next steps</a></div></nav>
+<main><div class="wrap"><p>Prepared by HMarcusWH, with Claude Code driving the Riemann Encabulator and the other tools. It covers two of three proposed collaboration items: (1) run both papers through the Encabulator as a reproducibility benchmark, and (3) find out whether the Encabulator can independently discover extensions. Item (2), an adversarial referee pass on the Encabulator's own results, is on the other side of the collaboration and is not touched here. Paths below are relative to the root of this repository.</p>
+<h2 id="summary">Summary</h2>
+<ul>
+<li><strong>Both papers reproduce.</strong> Nothing we ran contradicts any stated result in either paper.<ul>
+<li>arXiv:2612.26226: the Lean library builds and its axiom audit is clean. The Python script passes, and an independent re-implementation from the definitions agrees over Q, F_2, F_3 and F_(2^31−1).</li>
+<li>arXiv:2611.26896: SAT search with independently checked witnesses agrees with Theorems 1.3, 1.4 and 1.5 on every case that finished.</li>
+</ul>
+</li>
+<li><strong>Extensions found.</strong><ol>
+<li><em>Lie paper, characteristic 2</em> (Lean, plus exhaustive computation). Over every field, GDer = QDer and the Comm/Cent characterizations hold, with no <code>FieldNotTwo</code> hypothesis. The two places where <code>FieldNotTwo</code> really is needed are pinned down by Lean counterexamples over F_2. The exact char-2 correction is dim QCent = dim Comm + #(degree-1 vertices); this law is checked on all 208 graphs with up to 6 vertices.</li>
+<li><em>Problem 5.1, all orders equal to 4</em> (a short proof that rests on a published theorem). R_cyc(M_4,…,M_4) with ℓ colours equals min{n : n − ⌊√(2n+1/4) − 1/2⌋ &gt; ℓ}, via the chromatic number of the convex segment disjointness graph (Fabila-Monroy, Jonsson, Valtr and Wood). SAT confirms ℓ = 1…8.</li>
+<li><em>Problem 5.3: caterpillars do not always behave like stars</em> (certified). R_cyc(H, M_b) = a+b−2, one more than the star value R_cyc(S_a, M_b) = a+b−3, for explicit caterpillars: half the classes at (a,b) = (7,8), and <em>every</em> non-star class at (5,12), (5,16) and (7,12). The dihedral number of the 5-vertex path also jumps, while for some H it does not, so R_cyc ≠ R_dih can happen here. A partial theorem says exactly where the star value survives, and a proved necessary condition explains the exceptions.</li>
+</ol>
+</li>
+<li><strong>What the Encabulator contributed.</strong> The extensions above came from SAT search, Lean and ordinary reasoning. The Encabulator was then run systematically over both papers (§3): 4,922 tool calls with no errors, and <strong>686 Lean files generated by its <code>lean_export</code>, all compiled by us against its pinned Mathlib with standard axioms only.</strong><ul>
+<li><em>Lie paper, every graph with ≤ 5 vertices.</em> Its Smith forms reproduce Menet's dimension formulas over Q, F_2, F_3 and F_5 for Der, QCent, Comm and Cent (A-block), with no mismatches. The only torsion anywhere is a factor 2 in QCent, once per degree-1 vertex. From its own lattice tools it recovers the char-2 law from §1.3, with explicit F_2 counterexamples. On the 18 graphs with ≤ 4 vertices, every coordinate that Menet's theorems force to vanish (550 in all) has a compiled Lean certificate.</li>
+<li><em>Ramsey paper.</em> It certifies the arithmetic of every counting upper bound (120 LP certificates). In the 16 parity cases of Theorem 1.5 it shows counting is exactly tight, so the parity step cannot be avoided. Only there can the caterpillar exceptions of §2.4 occur.</li>
+<li><em>Limits.</em> Every certificate concerns explicit matrices. The link to a graph, and every combinatorial lemma (Theorem 2.7, Lemma 4.1, all SAT results), stays outside it. Its recurrence fitter gave a spurious law on 4 samples, which it flagged as <code>sample_only</code>.</li>
+</ul>
+</li>
+</ul>
+<p>Evidence labels used below:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lean</strong></td>
+<td>Checked by the Lean 4 kernel; axioms only <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>.</td>
+</tr>
+<tr>
+<td><strong>Cert</strong></td>
+<td>Explicit object checked by two checkers that share no code with the SAT encoder, plus a counting bound.</td>
+</tr>
+<tr>
+<td><strong>SAT</strong></td>
+<td>Lower bound from a witness re-checked by brute force; upper bound from an UNSAT answer of CaDiCaL 1.5.3 (pysat), with no DRAT proof saved.</td>
+</tr>
+<tr>
+<td><strong>Comp</strong></td>
+<td>Exhaustive exact computation from the definitions (our own code).</td>
+</tr>
+<tr>
+<td><strong>Enc</strong></td>
+<td>Certificate produced by an Encabulator tool and re-checked by our own integer arithmetic.</td>
+</tr>
+<tr>
+<td><strong>Proof</strong></td>
+<td>Written proof in this report; not machine-checked.</td>
+</tr>
+<tr>
+<td><strong>Conj</strong></td>
+<td>Conjecture supported only by the data shown.</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="1-arxiv-2612-26226-menet-the-vicinal-pre">1. arXiv:2612.26226 — Menet, <em>The Vicinal Preorder Dictionary for Dani–Mainkar Graph Lie Algebras</em></h2>
+<h3>1.1 Reproduction</h3>
+<ul>
+<li><strong>Lean library</strong> (<code>anc/lean</code>).<ul>
+<li><code>lake build</code> succeeds on the pinned toolchain v4.36.0, and also on Lean 4.35.0, the version the Encabulator ships.</li>
+<li><code>Verify.lean</code> audits 35 declarations. Every one depends only on <code>propext</code>/<code>Classical.choice</code>/<code>Quot.sound</code>, with no <code>sorryAx</code>.</li>
+<li>The sources contain no <code>sorry</code>, <code>admit</code>, <code>axiom</code> or <code>native_decide</code>.</li>
+<li>We read the definitions (<code>IsDerivation</code>, <code>IsQuasiDerivation</code>, <code>IsGeneralizedDerivation</code>, <code>IsCentroid</code>, <code>IsQuasiCentroid</code>, <code>IsCommutingMap</code>, biderivations, block matrices) against the paper and judge them faithful.</li>
+</ul>
+</li>
+<li><strong><code>verify_dimensions.py</code></strong> prints <code>ALL CHECKS PASSED in 35.39s</code> (208 graphs for linear operators, 52 for biderivations).</li>
+<li><strong>Independent re-implementation</strong> (Comp). We wrote our own sparse elimination code over Q (exact fractions) and over F_2, F_3 and F_(2^31−1). It computes every operator space directly from its defining identities, and it computes GDer directly with both witness maps as unknowns.<ul>
+<li>It covers all 208 graphs with |V| ≤ 6 for Der, QDer, GDer, Cent, QCent and Comm, and all 52 graphs with |V| ≤ 5 for biderivations (all, symmetric, skew-symmetric, alternating).</li>
+<li>It finds <strong>0 mismatches</strong> with the paper's formulas in characteristic ≠ 2.</li>
+<li>Spot values: K_5 gives Der 75, QDer = GDer 175, Cent 51, Comm = QCent 151, Bider 375. The Petersen graph (Example 6.1) gives 160, 1510, 675, 385, 151, 376, matching the paper. The rows of Table 2 also match.</li>
+</ul>
+</li>
+</ul>
+<h3>1.2 Points for the referee protocol (gaps, not errors)</h3>
+<ol>
+<li>The script never computes <strong>GDer</strong> directly; it relies on the theorem GDer = QDer. Our checker computes it directly, and it agrees.</li>
+<li>"Characteristic 0" is checked only through F_10007, and over F_2 only Der, QDer and Bider are checked. Our checker adds exact Q and the other spaces over F_2.</li>
+<li>A few statements are formalized in a weaker form than stated in the paper:<ul>
+<li>"Der₀ is abelian" is formalized only as "A is diagonal (Inc)".</li>
+<li>The semidirect-product isomorphism is formalized only through its A-block.</li>
+<li>The dimension formulas are proved on paper but are not in Lean.</li>
+</ul>
+</li>
+</ol>
+<h3>1.3 Extension: the Leger–Luks tower in characteristic 2</h3>
+<p>New file <code>GraphLie/AnyCharacteristic.lean</code>: 715 lines and 11 audited declarations, axioms ⊆ {propext, Classical.choice, Quot.sound}. It builds with the rest of the library (<code>lake build</code>, 16 jobs). All its theorems hold over an arbitrary <code>CommField K</code>, with no <code>FieldNotTwo</code> assumption.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Lean name</th>
+<th>Statement</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>isGeneralizedDerivation_iff_isQuasiDerivation'</code></td>
+<td>GDer(n_G) = QDer(n_G) over every field</td>
+<td><strong>Lean</strong> (new proof: the tests that force C(E)⊆V^iso and A∈Inc(V,≼) never see the second witness map, so the Leger–Luks splitting, which needs 1/2, is not needed)</td>
+</tr>
+<tr>
+<td><code>isCommutingMap_iff'</code>, <code>isCentroid_iff'</code></td>
+<td>block characterizations of Comm and Cent</td>
+<td><strong>Lean</strong>, any field</td>
+</tr>
+<tr>
+<td><code>isConnected_iff_small_centroid'</code>, <code>isConnected_iff_standard_commuting'</code></td>
+<td>both connectivity criteria</td>
+<td><strong>Lean</strong>, any field</td>
+</tr>
+<tr>
+<td><code>isQuasiCentroid_of_isCommutingMap</code>, <code>isCommutingMap_of_isCentroid</code></td>
+<td>Cent ⊆ Comm ⊆ QCent</td>
+<td><strong>Lean</strong>, any field</td>
+</tr>
+<tr>
+<td><code>isQuasiCentroid_conditions'</code></td>
+<td>necessary block conditions on QCent; in char 2 only A_{w,u} with N(w) = {u} escape</td>
+<td><strong>Lean</strong>, any field</td>
+</tr>
+<tr>
+<td><code>qcent_ne_comm_F2</code></td>
+<td>over F_2 the "leaf shift" on K_2 is a quasi-centroid map but not commuting</td>
+<td><strong>Lean</strong> counterexample</td>
+</tr>
+<tr>
+<td><code>skewBider_rigidity_fails_F2</code></td>
+<td>over F_2, K_1 (an antichain) has a non-inner skew-symmetric biderivation</td>
+<td><strong>Lean</strong> counterexample</td>
+</tr>
+</tbody>
+</table></div>
+<p>Computed in characteristic 2 (Comp; our predictions were written before the runs, and none failed):</p>
+<ul>
+<li><strong>dim QCent = dim Comm + #(vertices of degree 1)</strong> over F_2, on all 208 graphs with |V| ≤ 6. The two spaces differ on 105 of them.</li>
+<li>Cent and Comm keep their characteristic-0 formulas over F_2, and GDer = QDer over F_2 (consistent with the Lean theorem).</li>
+<li>Alternating-biderivation rigidity ⟺ the vicinal preorder is an antichain, in every characteristic tested.</li>
+<li>Skew-symmetric-biderivation rigidity fails in characteristic 2 on exactly 2 of the 52 graphs with |V| ≤ 5: <strong>K_1</strong> and <strong>C_5</strong>.</li>
+</ul>
+<p>Certificates for <em>every</em> prime at once (Enc). On the V→V block the quasi-centroid equations form an integer matrix. The other blocks have no torsion: their equations are free or have single ±1 entries. Over F_p, the dimension exceeds the dimension over Q by the number of invariant factors divisible by p. The Encabulator's <code>lattice_hermite</code> (chained to reduce rows, since the row lattice is preserved) and <code>lattice_smith</code> gave:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>graph</th>
+<th>Smith invariants (≠1)</th>
+<th>leaves</th>
+<th>conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K_2</td>
+<td>2, 2</td>
+<td>2</td>
+<td>dim QCent is the same over every field of char ≠ 2, and is +2 in char 2</td>
+</tr>
+<tr>
+<td>K_2 ⊔ K_1</td>
+<td>2, 2</td>
+<td>2</td>
+<td>same</td>
+</tr>
+<tr>
+<td>P_3</td>
+<td>2, 2</td>
+<td>2</td>
+<td>same</td>
+</tr>
+<tr>
+<td>K_3</td>
+<td>none</td>
+<td>0</td>
+<td>dim QCent is independent of the field</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each certificate (D = UAV with U and V unimodular) was re-multiplied by our own code. The block decomposition was then checked against the full QCent dimensions: over Q, F_2, F_3 and F_(2^31−1) for these 4 graphs, and over Q for 6 graphs on 4 vertices (<code>core_linear</code> rank and kernel certificates). The Encabulator's 12 × 12 limit is why only |V| ≤ 3 gets the every-prime statement.</p>
+<p><strong>Open, and suggested for Lean next:</strong> the converse direction of the char-2 QCent formula (QCent = Comm ⊕ ⟨leaf shifts⟩ over any field of characteristic 2), and the C_5 skew-biderivation phenomenon.</p>
+<hr />
+<h2 id="2-arxiv-2611-26896-damnjanovi-furmanov-m">2. arXiv:2611.26896 — Damnjanović, Furmanov, Maccarello, Menet, <em>On the cyclic and dihedral Ramsey numbers of separated caterpillars and nested matchings</em></h2>
+<p>There are no ancillary files. Everything below is our own SAT encoding of Γ_cyc- and Γ_dih-embeddability (all rotations, plus reflections for the dihedral case). It was validated on known values: R(M_4,M_4) = 5, R(S_3,S_3) = 3, R(S_4,S_4) = 6, R(S_3,S_4) = 5, and the Burr–Roberts values.</p>
+<h3>2.1 Reproduction of the theorems (SAT)</h3>
+<ul>
+<li><strong>Theorem 1.3, k = 2.</strong> Every pair of rotation classes of separated caterpillars of orders 2–6, in both the cyclic (190 cases) and the dihedral (91 cases) setting: all equal the Burr–Roberts value, with <strong>0 disagreements</strong>.</li>
+<li><strong>Theorem 1.4.</strong> F ∈ {C_a^mon, K_a, C_a^mon plus random chords}, a ≤ 5, against all caterpillar classes of order b ≤ 5 with 1+(a−1)(b−1) ≤ 14, cyclic and dihedral: 159 cases, <strong>0 disagreements</strong>.</li>
+<li><strong>Theorem 1.5.</strong> 158 cases: up to two stars of orders 2–6 and up to two nested matchings of orders 2–10 (r + ℓ ≤ 3, t_2 ≤ 1, predicted value ≤ 13).<ul>
+<li>157 are confirmed exactly.</li>
+<li>1 is undecided: (S_5, S_5, M_8), predicted 13. Its witness at 12 is verified, but the solver did not prove UNSAT at 13 within 300 s. The upper bound in that case is the paper's floor-counting argument, which is hard for CDCL.</li>
+<li><strong>0 disagreements.</strong></li>
+</ul>
+</li>
+<li><strong>Theorem 1.3, k = 3</strong> (partial; the run was still going when this was written; logged per case to <code>ramsey/results/k3_*.jsonl</code>). The sample is up to 6 random class triples for each order triple from 2–5, cyclic and dihedral: 85 cyclic and 75 dihedral cases in all.<ul>
+<li>Finished so far: 79 cyclic and 74 dihedral. 141 are confirmed exactly.</li>
+<li>12 are undecided: orders (4,5,5), predicted 9: cyclic VU/UVU/UVU, cyclic VU/UUU/UUU, cyclic UU/UUV/UVU, cyclic UU/UVU/UVU, cyclic VU/UUU/UUV, cyclic UV/UVU/UUV, dihedral UU/UVU/UVU, dihedral UV/UUU/UUU, dihedral UV/UUU/UVU, dihedral UV/UVU/UVU; orders (5,5,5), predicted 11: dihedral UUV/UVU/UUU, dihedral UVU/UVU/UVU. Their witnesses one below the predicted value are verified, but UNSAT at the predicted value did not finish within 300 s.</li>
+<li><strong>0 disagreements.</strong> The remaining cases are the hardest triples, (4,5,5) and (5,5,5).</li>
+</ul>
+</li>
+</ul>
+<h3>2.2 Problem 5.1 — several nested matchings</h3>
+<p><strong>Exact values</strong> (SAT; each value has a verified witness one below and UNSAT at the value). "base" = Σ(b_j − 2).</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>orders</th>
+<th>base</th>
+<th>R_cyc</th>
+<th>R − base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4,4</td>
+<td>4</td>
+<td>5</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,8</td>
+<td>8</td>
+<td>9</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,12</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>8,8</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4</td>
+<td>6</td>
+<td>7</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,6</td>
+<td>8</td>
+<td>9</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,8</td>
+<td>10</td>
+<td>11</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,10</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,6,8</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,12</td>
+<td>14</td>
+<td>15</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4,6</td>
+<td>10</td>
+<td>11</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4,8</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,6,6</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4,6,6</td>
+<td>14</td>
+<td>15</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4,4,6</td>
+<td>12</td>
+<td>13</td>
+<td>+1</td>
+</tr>
+<tr>
+<td>4,4,4,4,8</td>
+<td>14</td>
+<td>14</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4,4,4,4,4,6</td>
+<td>14</td>
+<td>14</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4,4,4,4,4,8</td>
+<td>16</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4,4,4,4,4,4,6</td>
+<td>16</td>
+<td>16</td>
+<td>0</td>
+</tr>
+<tr>
+<td>4 ×ℓ (ℓ = 2…8)</td>
+<td>2ℓ</td>
+<td>5, 7, 8, 9, 11, 12, 13</td>
+<td>+1, +1, 0, −1, −1, −2, −3</td>
+</tr>
+</tbody>
+</table></div>
+<p>(The two-colour values agree with Kucheriya–Petr–Yan's R_cyc(M_a, M_b) = a + b − 3 for a, b ≡ 0 mod 4.)</p>
+<p><strong>Theorem (all orders equal to 4).</strong> For every ℓ ≥ 1,</p>
+<pre><code>R_cyc(M_4, …, M_4) = R_dih(M_4, …, M_4) = min{ n : n − ⌊√(2n + 1/4) − 1/2⌋ &gt; ℓ }   (ℓ arguments).
+</code></pre>
+<p><em>Proof.</em> The Γ_cyc-copies of M_4 on 4 points in convex position are exactly the two pairs of disjoint non-crossing chords: {p_0p_3, p_1p_2} and {p_0p_1, p_2p_3}. We checked this against the SAT encoder's pattern set. So a colour class is M_4-free iff every two of its chords share an endpoint or cross. That is, it is an independent set of the <em>convex segment disjointness graph</em> D_n. Therefore an ℓ-colouring of K_n with no monochromatic M_4 is the same thing as a proper ℓ-colouring of D_n. Fabila-Monroy, Jonsson, Valtr and Wood (arXiv:1804.01057) proved χ(D_n) = n − ⌊√(2n + 1/4) − 1/2⌋, and χ(D_n) is non-decreasing in n. For M_4, Γ_dih- and Γ_cyc-embeddability coincide (Section 4 of the paper). ∎</p>
+<p>Sequence for ℓ = 1, 2, …: 4, 5, 7, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20, 22, … SAT independently confirms ℓ = 1…8. (The earlier 2011 lower-bound argument of Fabila-Monroy–Wood, arXiv:1105.4931, had a gap; the 2018 paper gives the exact value.)</p>
+<p><strong>Observation (Conj).</strong> Every computed case with at most three copies of M_4 has R = base + 1. With four copies the value depends on the rest:</p>
+<ul>
+<li>(4,4,4,4) = base;</li>
+<li>(4,4,4,4,6) = base + 1;</li>
+<li>(4,4,4,4,8) = base.</li>
+</ul>
+<p>Every computed case with five or more copies has R ≤ base. The general answer to Problem 5.1 therefore has to interpolate between "base + 1" and the FJVW function. A plausible mechanism: the n boundary chords of the polygon cost about n/2 colours of M_4 type (a convex thrackle holds at most two of them), whereas an M_b class with b ≥ 6 can hold all of them.</p>
+<h3>2.3 Problem 5.2 — stars and nested matchings with t_2 ≥ 2</h3>
+<p>77 cases, all exact (SAT). They cover one or two stars of orders 2–6 together with the matching tuples (4,4), (4,8), (8,8), (4,4,4), (4,4,6), (4,4,8), (4,6,8), with R ≤ 13. <strong>Every case gives R = base + 1</strong>, where base = Σ(a_i − 2) + Σ(b_j − 2), whatever the parity of t_1. Compare Theorem 1.5, where t_1 = 0 gives base + 2. <strong>Conj:</strong> R = base + 1 whenever t_2 ≥ 2, for the range covered here (at most three nested matchings). By §2.2, many copies of M_4 will break it.</p>
+<h3>2.4 Problem 5.3 — separated caterpillars versus nested matchings</h3>
+<p>Theorem 1.3 says every caterpillar behaves like the star of the same order. Theorem 1.5 gives the star value R(S_a, M_b) = a + b − 3 when a is odd and b ≡ 0 (mod 4). <strong>That analogy survives except in exactly the case where the paper's proof uses parity, and there it really fails.</strong></p>
+<p><strong>Theorem (partial answer to Problem 5.3; hand proof from the paper's own lemmas).</strong> Let H_1, …, H_r be separated caterpillars of orders a_1, …, a_r, and let b_1, …, b_ℓ be even with t_2 ≤ 1. Then R_cyc(H_1,…,H_r, M_{b_1},…,M_{b_ℓ}) = R_dih(…) equals the value given by Theorem 1.5 for stars of the same orders, in both of these cases:</p>
+<ul>
+<li><strong>(i)</strong> all a_j are even (t_1 = 0);</li>
+<li><strong>(ii)</strong> r = 1 and t_2 = 0.</li>
+</ul>
+<p>If r = 1, a_1 is odd and t_2 = 1, the value is the star value or the star value + 1. Both occur (below).</p>
+<p><em>Proof.</em> <strong>Upper bounds.</strong> In cases (i) and (ii), and for the "+1" bound, the paper's proof of the upper bound in Theorem 1.5 uses only edge counting: Theorem 2.7 for each star colour and Lemma 4.1 for each nested colour. Theorem 2.7 holds for every separated caterpillar, so these bounds transfer, and Proposition 2.1 gives R_dih ≤ R_cyc. The parity step (t_1 odd, t_2 = 1) is the only place where (a−2)-regularity of a star-free graph is used.</p>
+<p><strong>Lower bounds.</strong> In Lemma 4.3, Case 1 (t_1 = 0) colours each star class j by Circ(n, S_j), which has degree a_j − 2. For r = 1:</p>
+<ul>
+<li>Case 3 uses Circ(n, {1,…,p} ∪ {n/2}), of degree a − 2.</li>
+<li>Case 4 uses Circ(n, {1,…,p}), of degree a − 3.</li>
+</ul>
+<p>All of these are circulants of degree &lt; a_j − 1, so by Corollary 3.2 no separated caterpillar of order a_j is Γ_cyc-embeddable in them, and by Lemma 2.4 none is Γ_dih-embeddable. The nested colours are unchanged, and for them Γ_dih- and Γ_cyc-embeddability coincide. ∎</p>
+<p>Cases 2–4 with r ≥ 2 distribute arbitrary perfect matchings among the star colours. That keeps the degrees right, but it need not avoid caterpillars, so those cases stay open here. The SAT data below (r = 1, ℓ = 1) agree with the theorem in every case where it applies.</p>
+<ul>
+<li>For all caterpillar rotation classes of orders 2–7 against M_b with b ∈ {2, 4, 6, 8}, the values agree with the star formula (232 exact cases, cyclic and dihedral), <strong>except at a = 7, b = 8</strong>. There, <strong>8 of the 16 cyclic classes</strong> have R_cyc = 13 &gt; 12: UUUVU, UUUVV, UUVVU, UVUUU, UVUUV, UVVUU, VUUVU and VVUUU. All 10 dihedral classes give 12.</li>
+<li>At <strong>a = 5, b = 12</strong>, every non-star cyclic class (UUV, UVU, VUU) has R_cyc = 15 &gt; 14. Dihedrally, <strong>the path P_5 = UVU also has R_dih = 15</strong>; UUV has R_dih = 14 (SAT).</li>
+<li>At <strong>a = 5, b = 16</strong>, every non-star cyclic class has R_cyc = 19 &gt; 18. Dihedrally, the path UVU has R_dih = 19; UUV was undecided after 300 s.</li>
+<li>At <strong>a = 7, b = 12</strong>, <strong>all 15 non-star cyclic classes</strong> have R_cyc = 17 &gt; 16. Dihedrally, UUVUU, UUVUV, UVUVU (the path) and UVVVU have R_dih = 17. UUUUV, UUUVU, UUUVV, UUVVU and UVUUV were undecided after 300 s each.</li>
+<li>At <strong>a = 9, b = 4</strong>, all 63 non-star cyclic classes and all 35 dihedral classes have the star value 10 (SAT).</li>
+<li>At <strong>a = 9, b = 8</strong>, <strong>38 of the 63 non-star cyclic classes</strong> have R_cyc = 15 &gt; 14, and 25 have the star value (SAT). Dihedrally, <strong>all 35 classes have the star value 14</strong> (SAT), so for each of the 38 cyclic exceptions the dihedral number is still the star value. The path UVUVUVU is not an exception at (9,8) in either setting (R = 14), unlike at (5,12), (5,16) and (7,12).</li>
+<li>At a = 3 (b = 4, 8, 12), a = 5 (b = 4, 8) and a = 7 (b = 4) there are no exceptions.</li>
+</ul>
+<p>Summary of the cyclic exceptions (non-star classes with R_cyc = a + b − 2):</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>a \ b</th>
+<th>4</th>
+<th>8</th>
+<th>12</th>
+<th>16</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>0/3</td>
+<td>0/3</td>
+<td>3/3</td>
+<td>3/3</td>
+</tr>
+<tr>
+<td>7</td>
+<td>0/15</td>
+<td>8/15</td>
+<td>15/15</td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>0/63</td>
+<td>38/63</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The exceptions are not determined by maximum degree: at (9,8), classes with maximum degree 3, 4 and 6 occur on both sides.</p>
+<p>Status: <strong>Cert</strong> for every "+1" value at (7,8), (5,12) and (7,12) in the cyclic case, and for the path at (5,12) and (5,16) in the dihedral case (31 explicit colourings in all). Each witness is a 2-colouring of K_{a+b−3}, re-checked by (A) a literal backtracking search over injective homomorphisms with the "increasing up to rotation (and reflection)" test, and by (B) the paper's Lemma 2.3 criterion. The upper bound R ≤ a + b − 2 holds by counting for every separated caterpillar:</p>
+<p>⌊(a−2)n/2⌋ + (b−2)n/2 &lt; C(n, 2) at n = a + b − 2.</p>
+<p>The (9,8) witnesses and the dihedral "+1" values at (7,12) were checked by brute force (and the cyclic ones also by criterion (B)). The "= star value" entries rely on SAT UNSAT answers.</p>
+<p><strong>Why the paper's proof does not extend, and what any exception must look like.</strong></p>
+<p><em>Proposition (necessary condition, proved here).</em> Let a be odd, b ≡ 0 (mod 4), n = a + b − 3, and H a separated caterpillar of order a. Suppose K_n has a red/blue colouring with no Γ_cyc-copy of H in red (graph G) and none of M_b in blue (graph Y). Then the following hold. (The same argument works with several nested colours, t_2 = 1, taking Y to be their union.)</p>
+<p>(i) |E(G)| = (a−2)n/2 and every layer L_n(s) = {xy : x + y ≡ s mod n} contains exactly (b−2)/2 blue edges;</p>
+<p>(ii) Σ_v v · deg_G(v) ≡ 0 (mod n);</p>
+<p>(iii) in particular G is not (a−2)-regular. Hence for H = S_a no such colouring exists, which recovers Theorem 1.5 in this case.</p>
+<p><em>Proof.</em> n is even, so Theorem 2.7 gives |E(G)| ≤ (a−2)n/2, and Lemma 4.1 gives |E(Y)| ≤ (b−2)n/2 with at most (b−2)/2 blue edges per layer. The two bounds sum to (n−2)n/2 + n/2 = C(n, 2), so all of them are tight, which is (i). Sum x + y over the blue edges in two ways:</p>
+<ul>
+<li>By layers, the sum is ≡ q · Σ_s s = q · n(n−1)/2 ≡ n/2 (mod n), since q = (b−2)/2 is odd.</li>
+<li>By vertices, the sum is Σ_v v (n−1−deg_G v) = n(n−1)²/2 − Σ_v v deg_G v ≡ n/2 − Σ_v v deg_G v (mod n).</li>
+</ul>
+<p>Equating the two gives (ii). If G were (a−2)-regular then Σ_v v deg_G v = (a−2)n(n−1)/2 ≡ n/2 (mod n), contradicting (ii). ∎</p>
+<p>All 31 certified witnesses satisfy (i) and (ii) and are non-regular; we checked this mechanically (<code>scripts/recheck_offline.py colourings</code>). For example, the P_5 witness on 14 vertices has degrees [2,2,3,5,2,4,3,2,2,2,2,3,6,4] and Σ v·deg = 294 = 21·14. So the exceptions are exactly what this parity argument permits: extremal, non-regular H-free graphs whose degree-weighted vertex sum vanishes mod n. For stars, Theorem 2.7's extremal graphs are forced to be regular. For other caterpillars they are not, and from some b on the obstruction disappears.</p>
+<p><strong>Conj (Problem 5.3, a odd, b ≡ 0 mod 4).</strong> For every odd a ≥ 5 there is b_0(a) such that R_cyc(H, M_b) = a + b − 2 for every non-star separated caterpillar H of order a and every b ≥ b_0(a) with b ≡ 0 (mod 4). The data give b_0(5) = 12 and b_0(7) = 12: at b = 8 there are no exceptions for a = 5 and 8 of 15 for a = 7, and at b = 12 every non-star class is an exception for both. For a = 9 the threshold is above 8 (38 of 63 classes are exceptions at b = 8). In every computed row and column of the table the fraction of exceptional classes is non-decreasing. (For b ≡ 2 mod 4, or a even, the star value is a theorem: see above.) The dihedral analogue holds for the path but not for every H: UUV at (5,12) has R_dih = 14 (SAT).</p>
+<hr />
+<h2 id="3-the-encabulator-drill-everything-it-pr">3. The Encabulator drill: everything it produced on both papers</h2>
+<p>Every number in this section comes from real MCP <code>tools/call</code> requests to the locally installed server (riemann-encabulator 0.2.1, commit 2892cf7). Every request and response is in the JSON-RPC transcripts. Each certificate was then re-checked by our own exact arithmetic, and each Lean file was compiled by us. <code>scripts/recheck_offline.py</code> repeats every one of these re-checks with the Python standard library only.</p>
+<p><strong>Calls.</strong> 4,922 <code>tools/call</code> requests in this drill and the earlier session, with <strong>0 errors</strong>:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Calls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>lattice_smith</code></td>
+<td>1,160</td>
+</tr>
+<tr>
+<td><code>core_linear</code></td>
+<td>505</td>
+</tr>
+<tr>
+<td><code>build_goal</code>, <code>plan_proof</code>, <code>verify_proof</code>, <code>lean_export</code></td>
+<td>766 each (<code>lean_export</code> 767)</td>
+</tr>
+<tr>
+<td><code>domain_call</code></td>
+<td>83</td>
+</tr>
+<tr>
+<td><code>core_witness_check</code></td>
+<td>57</td>
+</tr>
+<tr>
+<td><code>lattice_homology</code></td>
+<td>21</td>
+</tr>
+<tr>
+<td><code>fit_recurrence</code>, <code>forecast_recurrence</code></td>
+<td>11, 10</td>
+</tr>
+<tr>
+<td><code>lattice_hermite</code></td>
+<td>6</td>
+</tr>
+<tr>
+<td><code>domain_catalog</code>, <code>engine_status</code>, <code>lean_recurrence</code></td>
+<td>2, 1, 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>(The 766 pipelines include 80 from a pilot run on graphs with ≤ 3 vertices, which was then repeated inside the full run.)</p>
+<p><strong>Pipeline for each Lean certificate.</strong></p>
+<ol>
+<li><code>build_goal</code> compiles a typed goal: <code>linearSystemInconsistent</code>, <code>linearProgramInfeasible</code> or <code>linearProgramOptimal</code>.</li>
+<li><code>plan_proof</code> finds a proof-v1 object: a left obstruction, a Farkas multiplier or a primal–dual pair.</li>
+<li><code>verify_proof</code> replays it in Python against the separately built goal.</li>
+<li><code>lean_export</code> emits two files, <code>EncabulatorExpected.lean</code> (the statement) and <code>EncabulatorConsumer.lean</code> (the proof via a bridge lemma).</li>
+</ol>
+<p>The server marks these <code>kernel_checked: false</code>, so we compiled every file ourselves:</p>
+<ul>
+<li>Lean <code>v4.33.0-rc2</code> (commit d8b18978…) and Mathlib <code>51e6992efd06126df61a496bebf8f49482a4e129</code>, exactly the pins in the export manifest, with the Mathlib cache.</li>
+<li>The bridge modules <code>EncabulatorLinearSystem</code>, <code>EncabulatorLinearProgram</code> and <code>EncabulatorLinearProgramBounds</code> come from the Encabulator repository.</li>
+</ul>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Batch</th>
+<th>Files compiled</th>
+<th>Succeeded</th>
+<th>Axioms of <code>EncabulatorConsumer.checked</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lie functionals (§3.1)</td>
+<td>550</td>
+<td><strong>550</strong></td>
+<td><code>propext, Classical.choice, Quot.sound</code></td>
+</tr>
+<tr>
+<td>Ramsey counting LPs (§3.2)</td>
+<td>120</td>
+<td><strong>120</strong></td>
+<td>same</td>
+</tr>
+<tr>
+<td>Ramsey feasibility LPs (§3.2)</td>
+<td>16</td>
+<td><strong>16</strong></td>
+<td>same</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mean compile time is about 4 s per file. The positive-definite export family also imports a module from the author's <code>zeta-23-lean</code> repository. We did not need it and did not build it.</p>
+<h3>3.1 Lie paper (arXiv:2612.26226)</h3>
+<p><strong>Setup.</strong> For each graph G, the A-block (V→V part) of each operator space is cut out by integer linear equations, written from the definitions (<code>lie/checker/lie_systems.py</code>). Only this block can carry characteristic dependence.</p>
+<ul>
+<li><strong>Der:</strong> [Av_u, v_v] + [v_u, Av_v] = 0 for non-adjacent u ≠ v.</li>
+<li><strong>QCent:</strong> [Av_j, v_k] = [v_j, Av_k] for all j, k.</li>
+<li><strong>Comm:</strong> the QCent equations plus [Av_u, v_u] = 0.</li>
+<li><strong>Cent:</strong> [Av_u, v_v] = 0 for non-adjacent u, v (including u = v), plus the QCent equation for adjacent pairs.</li>
+</ul>
+<p>The systems split into tiny connected blocks: at most 5 unknowns and 10 equations for |V| ≤ 5. Packed block-diagonally, every graph with ≤ 5 vertices fits the 12 × 12 lattice tools. The earlier remark that "a 4-vertex QCent system already exceeds the limits" was too pessimistic.</p>
+<p><strong>(a) Dimensions over Q, F_2, F_3 and F_5 for all 52 graphs with ≤ 5 vertices</strong> (<strong>Enc</strong>). For each of the 208 (graph, operator) pairs:</p>
+<ul>
+<li><code>core_linear</code> gave the rank with a pivot minor and a nullspace basis.</li>
+<li><code>lattice_smith</code> gave D = UAV with unimodular U and V.</li>
+<li>We re-checked UAV = D, det U and det V = ±1, the divisibility chain, the rank, and that every kernel vector is a solution.</li>
+</ul>
+<p>The dimension over F_p predicted from the Smith invariants equals our independent rank mod p for every pair and every field. It also equals Menet's closed forms, which are stated for char ≠ 2 and extended to F_2 in §1.3 (for QCent with the #leaves correction). <strong>0 mismatches.</strong></p>
+<p><strong>(b) Where characteristic matters</strong> (<strong>Enc</strong>). Across all 208 systems the only invariant factors different from 1 are <strong>2's in QCent, exactly one per degree-1 vertex</strong>: 27 graphs carry them, with 1 to 4 factors each. So Der, Comm and Cent have the same A-block dimension in every characteristic on all these graphs. QCent differs from Comm only in characteristic 2, by #leaves. This rediscovers, from the Encabulator's lattice tools alone, the law QCent = Comm + #(degree-1 vertices) found in §1.3.</p>
+<p><strong>(c) Every forced coordinate, certified and compiled</strong> (<strong>Enc + Lean</strong>, graphs with ≤ 4 vertices). Menet's theorems say certain linear functionals vanish on the solution space:</p>
+<ul>
+<li>A_{w,u} = 0 for N(w) ⊄ N[u] (Der);</li>
+<li>A_{w,u} = 0 for w non-isolated and u ≠ w, and A_{u,u} = A_{v,v} on edges (QCent, Comm, Cent).</li>
+</ul>
+<p>For each of the <strong>550</strong> such functionals f on the 18 graphs with ≤ 4 vertices, the Encabulator proved that the system "equations of G restricted to f's block, plus f = 1" has no real solution, and exported the proof. All 550 compiled. Each witness uses at most three equations of the system.</p>
+<p>A second Encabulator call (<code>lattice_smith</code> solving Mᵀy = f over Z) decided whether f lies in the integer row lattice, that is, whether it vanishes over <em>every</em> field:</p>
+<ul>
+<li><strong>530 do.</strong></li>
+<li><strong>The other 20 are exactly the QCent entries A_{w,u} with N(w) = {u}</strong> (w a leaf, u its neighbour). For these the obstruction index is 2.</li>
+<li>For each of the 20, <code>lattice_smith</code> mod 2 produced an explicit F_2 solution of the QCent system with that entry equal to 1, re-checked by us. This is a concrete quasicentroid that is not a commuting map. It shows why Theorem (Centroid, Quasicentroid, Commuting Maps)(1) needs char ≠ 2.</li>
+</ul>
+<p>Menet's claimed basis vectors are E_{w,u} for w ≼ u, the identity on each component of size ≥ 2, and the isolated rows. The 45 that touch at least one equation were checked as solutions with <code>core_witness_check</code>. The rest are unconstrained variables.</p>
+<p><strong>(d) Connectivity ⇔ small centroid</strong> (<strong>Enc</strong>). For all 33 graphs with 2–5 vertices and no isolated vertex:</p>
+<ul>
+<li><code>constructUndirectedConnectivity</code> produced a spanning tree or a separating cut;</li>
+<li><code>verifyUndirectedConnectivity</code> accepted it;</li>
+<li>the Cent A-block has dimension 1 exactly for the 30 connected graphs, over Q and over F_2.</li>
+</ul>
+<p>This instance-checks the connectivity theorem (equivalence of (1) and (2)) on these graphs.</p>
+<p><strong>(e) Families</strong> (<strong>Enc</strong>; extrapolation only).</p>
+<ul>
+<li><strong>Polynomial families.</strong> For P_n, C_n and K_{1,n−1}, we computed dim Der and dim QCent with our full checker, which uses no closed forms. The Encabulator's <code>fit_recurrence</code> proposed (x−1)³ for all six sequences. <code>forecast_recurrence</code> then predicted four further terms each, and all 24 match Menet's formulas.</li>
+<li><strong>K_n.</strong> With only 4 samples (n = 3…6) it proposed a spurious order-2 rational law, flagged <code>sample_only</code>, and its forecasts are wrong (e.g. 48357/250 against the true 196 for dim Der(n_{K_7})). Its labels were the right warning.</li>
+<li><strong>Lean.</strong> <code>lean_recurrence</code> produced a kernel-checked proof (Lean 4.35, core only; axioms <code>propext</code>, <code>Quot.sound</code>) that every trajectory of the 3 × 3 unipotent matrix model satisfies the law. We recompiled it, and the SHA-256 matches. It says nothing about Lie algebras beyond that model.</li>
+</ul>
+<p><strong>(f) Beyond the paper: integral Lie-ring homology</strong> (<strong>Enc</strong>). <code>lattice_homology</code> computed the Chevalley–Eilenberg homology H_k(n_G; Z) for the four graphs whose exterior powers fit 12 × 12. All are torsion-free, and the Betti numbers agree with our own ranks mod 2 and mod 3:</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Graph</th>
+<th>Betti numbers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>K_2 (Heisenberg)</td>
+<td>1, 2, 2, 1</td>
+</tr>
+<tr>
+<td>K_2 + K_1</td>
+<td>1, 3, 4, 3, 1</td>
+</tr>
+<tr>
+<td>P_3</td>
+<td>1, 3, 6, 6, 3, 1</td>
+</tr>
+<tr>
+<td>K_2 + 2K_1</td>
+<td>1, 4, 7, 7, 4, 1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Larger graphs exceed the tool's size limit.</p>
+<h3>3.2 Ramsey paper (arXiv:2611.26896)</h3>
+<p>The Encabulator has no graph, embedding or SAT tools, so it can certify only the <em>arithmetic</em> of the counting arguments. The combinatorial inputs, Theorem 2.7 (at most ⌊(a−2)N/2⌋ edges without a caterpillar) and Lemma 4.1 (at most b/2 − 1 edges per layer without M_b), are hypotheses and are not formalized.</p>
+<ul>
+<li><strong>Upper-bound counting</strong> (<strong>Enc + Lean</strong>, 120 certificates). Each is an LP over the nonnegative reals: x_j + s_j = cap_j for each colour, Σ x_j = C(N,2). The exported Lean theorem is <code>¬ ∃ x ≥ 0, A x = b</code>, proved by a Farkas multiplier. They cover:<ul>
+<li>the counting step of Theorem 1.5 for (S_a, M_b), a = 2…9, b = 2…16, in all 48 non-parity cases;</li>
+<li>Theorem 1.3 for two caterpillars of orders 2…9 (36 cases);</li>
+<li>the "+1" bound R ≤ a+b−2 of §2.4 for all 12 (a, b) in the table;</li>
+<li>step (i) of the Proposition in §2.4 at n = a+b−3: a layer with q − 1 blue edges is impossible, and so is a red graph one edge short of extremal (12 + 12).</li>
+</ul>
+</li>
+<li><strong>Where counting fails</strong> (<strong>Enc + Lean</strong>, 16 certificates). In the 16 parity cases (a odd, b ≡ 0 mod 4, a ≤ 9, b ≤ 16), <code>planLinearProgram</code> found, and the Lean export certifies, a feasible point of the same LP at N = R. The caps sum to exactly C(N,2). Counting alone therefore cannot prove Theorem 1.5 there; the parity step is needed. These are the only two-colour cases in which the caterpillar exceptions of §2.4 can occur, and they occur in some of them.</li>
+<li><strong>Not certifiable here.</strong> Every SAT result, every lower-bound colouring (checked by our own brute force) and the parity argument itself. The parity argument is an integer, not a linear, statement.</li>
+</ul>
+<h3>3.3 What the Lean files do and do not prove</h3>
+<p>Each Lie certificate is a Mathlib theorem <code>¬ ∃ x : Fin n → ℝ, M *ᵥ x = b</code> about an explicit integer matrix M of at most 7 × 4. The rows of M are equations of a specific graph's operator system, which the JSON next to each file names (for example <code>[Av0,v1]−[v0,Av1] coeff of e01</code>), plus the target row.</p>
+<p>That M really is G's system is established by our generator <code>lie/checker/lie_systems.py</code> and by a second, separately written generator in <code>scripts/recheck_offline.py</code>, not by Lean. Its systems give exactly the dimensions of Menet's formulas, which our separate full checker <code>lie/checker/lie_ops.py</code> also reproduces (§1.1). The theorems are over ℝ. Characteristic independence comes from the integer-lattice certificates in (c), which are Encabulator certificates re-checked by us but not Lean.</p>
+<p>So these files are kernel-checked <em>instances</em> of Menet's characterizations for 18 graphs. They are not a general theorem. The general theorems remain Menet's own Lean library (§1.1) and our characteristic-2 extension (§1.3).</p>
+<hr />
+<h2 id="4-files">4. Files</h2>
+<p>All paths are relative to the root of this repository. <code>CLAIMS.md</code> maps each claim above to its evidence and to the command that re-checks it.</p>
+<ul>
+<li><strong>Lean extension:</strong> <code>lie/lean/GraphLie/AnyCharacteristic.lean</code> and <code>lie/lean/GraphLie/VerifyAnyChar.lean</code>, with the axiom audits in <code>lie/lean/axioms/</code>. <code>lie/lean/build.sh</code> fetches Menet's library from arXiv (SHA-256 pinned, <code>scripts/fetch_menet_anc.sh</code>), adds the extension, builds it and prints both audits. Menet's own files are not redistributed here.</li>
+<li><strong>Independent operator-space checker:</strong> <code>lie/checker/lie_ops.py</code> and <code>lie/checker/run_lie.py</code>; results in <code>lie/results/lie_ops_*.json</code>. Menet's script output is in <code>lie/results/menet_verify_output.txt</code>.</li>
+<li><strong>Ramsey SAT tools:</strong><ul>
+<li><code>ramsey/sat/ramsey_sat.py</code> (encoder and brute-force checker);</li>
+<li><code>ramsey/sat/run_ramsey_verify*.py</code>, <code>run_ramsey_explore.py</code>, <code>run_p51_*.py</code>, <code>run_p53_map*.py</code>, <code>run_m4x8.py</code>, <code>run_k3.py</code>;</li>
+<li>results in <code>ramsey/results/</code> (<code>*.json</code>, <code>*.log</code>, <code>k3_*.jsonl</code>).</li>
+</ul>
+</li>
+<li><strong>The 31 explicit colourings:</strong> <code>ramsey/certificates/p53_certificates.json</code> and <code>ramsey/certificates/cert_*.json</code>, produced by <code>cert_p53.py</code> and <code>cert_general.py</code> in the same folder.</li>
+<li><strong>Encabulator drill</strong> (<code>encabulator/</code>; see <code>encabulator/README.md</code>):<ul>
+<li><code>results/lie/summary.json</code>: per graph and operator, dimensions from Smith forms, independent dimensions, Menet's values, torsion, functionals and basis checks.</li>
+<li><code>results/lie/components/*.json</code>: every <code>core_linear</code> and <code>lattice_smith</code> certificate with its re-check.</li>
+<li><code>results/lie/functionals/*.json</code>: 550 records (goal, proof, replay, Lean export, integer-lattice solve, mod-2 counterexample).</li>
+<li><code>results/ramsey/lp*/</code>: 136 LP records.</li>
+<li><code>results/connectivity/</code>, <code>results/families/</code>, <code>results/homology/</code>.</li>
+<li><code>results/drill_analysis.json</code>: the totals quoted in §3.</li>
+<li><code>lean/exports/</code>: every exported Lean pair as compiled, with its compile log and axiom printout. <code>lean/bridge/</code> holds the three Encabulator bridge modules (Apache-2.0).</li>
+<li><code>drivers/</code>: the MCP client <code>enc.py</code> and every driver script.</li>
+<li><code>transcripts/*.jsonl.gz</code>: the full JSON-RPC log of every Encabulator call.</li>
+</ul>
+</li>
+<li><strong>Re-checking:</strong> <code>scripts/recheck_offline.py</code> (no Encabulator, Lean or SAT solver needed), <code>scripts/setup_mathlib.sh</code> and <code>scripts/compile_exports.sh</code> (recompile the Lean exports at the pinned Mathlib).</li>
+</ul>
+<hr />
+<h2 id="5-honest-capability-report-the-encabulat">5. Honest capability report: the Encabulator on this material</h2>
+<ul>
+<li><strong>Setup.</strong> Riemann-Encabulator-2 cloned at commit 2892cf7 and installed locally. The MCP server reports <code>riemann-encabulator 0.2.1</code>, 121 tools, 121 self-tests passed, and all backends available (native, Lean 4.35.0, Node, NumPy/SciPy). Pinned Mathlib for compiling its exports: <code>51e6992e</code>, with Lean <code>v4.33.0-rc2</code>.</li>
+<li><strong>Where it added value.</strong><ol>
+<li><em>Certified linear algebra at scale.</em> After block decomposition, every system in the Lie paper up to 5 vertices fits its limits. Its Smith forms settle each case for every prime at once; Menet's script samples primes.</li>
+<li><em>Lean output that compiles.</em> <code>lean_export</code> turned 686 proofs into Mathlib theorems that compiled unchanged against the pinned commit, with standard axioms. That is a real, reusable artifact, even though each statement is about an explicit matrix.</li>
+<li><em>Locating where characteristic and parity matter.</em> Its integer-lattice solves isolated exactly the 20 leaf entries that fail in characteristic 2, with counterexamples. Its LP certificates showed counting is exactly tight in the 16 parity cases of Theorem 1.5.</li>
+<li><em>Disciplined recurrence handling.</em> It labelled short-sample fits <code>sample_only</code>, and refused to fit (<code>open</code>) the FJVW sequence from §2.2, which has no linear recurrence. Its one spurious fit (K_n, 4 samples) carried that warning.</li>
+</ol>
+</li>
+<li><strong>Where it could not help.</strong><ul>
+<li>There are no tools for graphs, embeddings, SAT or search, so all Ramsey combinatorics used our own pysat encoder.</li>
+<li>Its goal language is real linear algebra and LP, so graph-general statements (all G, all n) are out of reach. Only instances can be certified.</li>
+<li>The server does not compile <code>lean_export</code> output (<code>kernel_checked: false</code>); that needs Mathlib at its pin, which we set up separately (<code>scripts/setup_mathlib.sh</code>).</li>
+<li><code>lean_recurrence</code> proves statements about a matrix model, not about Lie algebras.</li>
+<li>Its 12 × 12 lattice limit blocks Lie-ring homology beyond 5-dimensional algebras.</li>
+</ul>
+</li>
+<li><strong>Answer to item (3)</strong> ("can the Encabulator independently discover extensions?"). <em>Partly, in the linear-algebra layer.</em> Pointed at Menet's systems, its own lattice tools reproduce the characteristic-2 correction (QCent = Comm + #leaves) with explicit counterexamples. Its LP tools single out the parity cases of Theorem 1.5 as the only place where counting is not enough. It did not, and with this tool surface could not, find the Ramsey extensions (§2.2–2.4) or prove anything for all graphs. Useful additions would be:<ul>
+<li>a graph/embedding-pattern tool with SAT plus DRAT proof checking;</li>
+<li>Smith forms beyond 12 × 12;</li>
+<li>a server-side "compile this export against the pinned Mathlib" step.</li>
+</ul>
+</li>
+</ul>
+<h2 id="6-suggested-next-steps">6. Suggested next steps</h2>
+<ol>
+<li>Save DRAT proofs for the UNSAT claims, especially the "= star value" entries in §2.4 and the base-level values in §2.2, and check them with <code>drat-trim</code>.</li>
+<li>Formalize in Lean the char-2 QCent formula and the necessary condition in §2.4. The latter is short and purely combinatorial.</li>
+<li>Push the Problem 5.3 map to a = 9 with b ≥ 12, and to a = 11, to pin down b_0(a). Also settle the dihedral classes left undecided at (5,16) and (7,12).</li>
+<li>Give a construction for the exceptions in §2.4: an extremal non-regular H-free circulant-plus-matching graph with Σ v·deg ≡ 0 mod n.</li>
+<li>Extend the Encabulator certificates to |V| = 5 (3,208 functionals, about 2 hours of calls plus about 3.5 hours of compiling) if instance coverage is wanted.</li>
+</ol></div></main>
+<script>{
+const D={"fj": [4, 5, 7, 8, 9, 11, 12, 13, 14, 16], "sat": [4, 5, 7, 8, 9, 11, 12, 13], "enc": [[6, 11], [7, 13.333333333333334], [8, 15.666666666666666], [9, 18.555555555555557], [10, 22.22222222222222]]}, svg=document.getElementById('chart');
+function draw(){
+  const W=svg.clientWidth||600, small=W<520, H=Math.round(W*(small?0.78:0.56)), ml=small?34:46, mr=small?96:150, mt=14, mb=44;
+  svg.setAttribute('viewBox','0 0 '+W+' '+H); svg.setAttribute('height',H);
+  const X=l=>ml+(l-1)/9*(W-ml-mr), Y=r=>mt+(24-r)/21*(H-mt-mb), o=[];
+  for(let r=3;r<=24;r+=3) o.push('<line x1="'+ml+'" x2="'+(W-mr)+'" y1="'+Y(r)+'" y2="'+Y(r)+'" class="grid"/><text x="'+(ml-7)+'" y="'+(Y(r)+4)+'" class="tick" text-anchor="end">'+r+'</text>');
+  for(let l=1;l<=10;l++) o.push('<text x="'+X(l)+'" y="'+(H-mb+19)+'" class="tick" text-anchor="middle">'+l+'</text>');
+  o.push('<text x="'+((ml+W-mr)/2)+'" y="'+(H-5)+'" class="axis" text-anchor="middle">number of colours ℓ</text>');
+  const pl=(pts,c)=>'<polyline class="'+c+'" points="'+pts.map(([l,r])=>X(l)+','+Y(r)).join(' ')+'"/>';
+  o.push(pl([[1,3],[10,21]],'base'));
+  o.push(pl(D.fj.map((r,i)=>[i+1,r]),'fj'));
+  o.push(pl(D.enc,'enc'));
+  D.enc.slice(1).forEach(([l,r])=>o.push('<circle cx="'+X(l)+'" cy="'+Y(r)+'" r="5" class="encdot"/>'));
+  D.sat.forEach((r,i)=>o.push('<circle cx="'+X(i+1)+'" cy="'+Y(r)+'" r="6.5" class="sat"><title>ℓ='+(i+1)+': R='+r+'</title></circle>'));
+  const t=(x,y,s,c)=>o.push('<text x="'+x+'" y="'+y+'" class="lab '+(c||'')+'">'+s+'</text>');
+  t(X(10)+8,Y(22.2)-8,'Encabulator fit');
+  t(X(10)+8,Y(21)+14,'2ℓ+1 (base+1)');
+  t(X(10)+8,Y(D.fj[9])+5,'FJVW formula','strong');
+  o.push('<text x="'+(X(7)-9)+'" y="'+(Y(40/3)-6)+'" class="lab small" text-anchor="end">40/3</text>');
+  t(X(3.4),Y(4.6),'SAT-exact values');
+  svg.innerHTML=o.join('');
+}
+const ro=new ResizeObserver(draw); ro.observe(svg); draw();
+}</script>
+</body></html>

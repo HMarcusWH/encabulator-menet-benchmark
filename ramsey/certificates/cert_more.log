@@ -1,0 +1,22 @@
+cyc 7 12 UUUUV SAT True [40, 80]
+cyc 7 12 UUUVU SAT True [40, 80]
+cyc 7 12 UUUVV SAT True [40, 80]
+cyc 7 12 UUVUU SAT True [40, 80]
+cyc 7 12 UUVUV SAT True [40, 80]
+cyc 7 12 UUVVU SAT True [40, 80]
+cyc 7 12 UVUUU SAT True [40, 80]
+cyc 7 12 UVUUV SAT True [40, 80]
+cyc 7 12 UVUVU SAT True [40, 80]
+cyc 7 12 UVVUU SAT True [40, 80]
+cyc 7 12 UVVVU SAT True [40, 80]
+cyc 7 12 VUUUU SAT True [40, 80]
+cyc 7 12 VUUVU SAT True [40, 80]
+cyc 7 12 VUVUU SAT True [40, 80]
+cyc 7 12 VVUUU SAT True [40, 80]
+counting proves R <= 17 : True
+cyc 5 16 UUV SAT True [27, 126]
+cyc 5 16 UVU SAT True [27, 126]
+cyc 5 16 VUU SAT True [27, 126]
+counting proves R <= 19 : True
+dih 5 16 UVU SAT True [27, 126]
+counting proves R <= 19 : True

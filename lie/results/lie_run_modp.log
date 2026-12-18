@@ -1,0 +1,9 @@
+graphs: 208
+p=2: 208 graphs done in 3.4s, mismatches so far 0
+p=3: 208 graphs done in 3.5s, mismatches so far 0
+p=2147483647: 208 graphs done in 4.3s, mismatches so far 0
+MISMATCHES: 0
+
+real	0m11.356s
+user	0m11.227s
+sys	0m0.024s

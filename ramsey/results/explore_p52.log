@@ -1,0 +1,78 @@
+(2,) (4, 4) t1= 0 t2= 2 base= 4 R= 5 exact {4: 'SAT-verified', 5: 'UNSAT'} 0s
+(2,) (4, 8) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 0s
+(2,) (8, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(2,) (4, 4, 4) t1= 0 t2= 3 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 0s
+(2,) (4, 4, 6) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 0s
+(2,) (4, 4, 8) t1= 0 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 0s
+(2,) (4, 6, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(3,) (4, 4) t1= 1 t2= 2 base= 5 R= 6 exact {5: 'SAT-verified', 6: 'UNSAT'} 0s
+(3,) (4, 8) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 0s
+(3,) (4, 4, 4) t1= 1 t2= 3 base= 7 R= 8 exact {7: 'SAT-verified', 8: 'UNSAT'} 0s
+(3,) (4, 4, 6) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 0s
+(3,) (4, 4, 8) t1= 1 t2= 3 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 0s
+(4,) (4, 4) t1= 0 t2= 2 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 0s
+(4,) (4, 8) t1= 0 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 1s
+(4,) (4, 4, 4) t1= 0 t2= 3 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 1s
+(4,) (4, 4, 6) t1= 0 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 1s
+(4,) (4, 4, 8) t1= 0 t2= 3 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 11s
+(5,) (4, 4) t1= 1 t2= 2 base= 7 R= 8 exact {7: 'SAT-verified', 8: 'UNSAT'} 11s
+(5,) (4, 8) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 14s
+(5,) (4, 4, 4) t1= 1 t2= 3 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 14s
+(5,) (4, 4, 6) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 18s
+(6,) (4, 4) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 18s
+(6,) (4, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 52s
+(6,) (4, 4, 4) t1= 0 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 52s
+(6,) (4, 4, 6) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 135s
+(2, 2) (4, 4) t1= 0 t2= 2 base= 4 R= 5 exact {4: 'SAT-verified', 5: 'UNSAT'} 135s
+(2, 2) (4, 8) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 135s
+(2, 2) (8, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 135s
+(2, 2) (4, 4, 4) t1= 0 t2= 3 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 135s
+(2, 2) (4, 4, 6) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 135s
+(2, 2) (4, 4, 8) t1= 0 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 135s
+(2, 2) (4, 6, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 136s
+(2, 3) (4, 4) t1= 1 t2= 2 base= 5 R= 6 exact {5: 'SAT-verified', 6: 'UNSAT'} 136s
+(2, 3) (4, 8) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 136s
+(2, 3) (4, 4, 4) t1= 1 t2= 3 base= 7 R= 8 exact {7: 'SAT-verified', 8: 'UNSAT'} 136s
+(2, 3) (4, 4, 6) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 136s
+(2, 3) (4, 4, 8) t1= 1 t2= 3 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 136s
+(2, 4) (4, 4) t1= 0 t2= 2 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 136s
+(2, 4) (4, 8) t1= 0 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 136s
+(2, 4) (4, 4, 4) t1= 0 t2= 3 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 136s
+(2, 4) (4, 4, 6) t1= 0 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 136s
+(2, 4) (4, 4, 8) t1= 0 t2= 3 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 147s
+(2, 5) (4, 4) t1= 1 t2= 2 base= 7 R= 8 exact {7: 'SAT-verified', 8: 'UNSAT'} 147s
+(2, 5) (4, 8) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 149s
+(2, 5) (4, 4, 4) t1= 1 t2= 3 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 149s
+(2, 5) (4, 4, 6) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 153s
+(2, 6) (4, 4) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 153s
+(2, 6) (4, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 196s
+(2, 6) (4, 4, 4) t1= 0 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 196s
+(2, 6) (4, 4, 6) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 259s
+(3, 3) (4, 4) t1= 2 t2= 2 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 259s
+(3, 3) (4, 8) t1= 2 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 259s
+(3, 3) (4, 4, 4) t1= 2 t2= 3 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 259s
+(3, 3) (4, 4, 6) t1= 2 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 259s
+(3, 3) (4, 4, 8) t1= 2 t2= 3 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 273s
+(3, 4) (4, 4) t1= 1 t2= 2 base= 7 R= 8 exact {7: 'SAT-verified', 8: 'UNSAT'} 273s
+(3, 4) (4, 8) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 276s
+(3, 4) (4, 4, 4) t1= 1 t2= 3 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 276s
+(3, 4) (4, 4, 6) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 283s
+(3, 5) (4, 4) t1= 2 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 283s
+(3, 5) (4, 8) t1= 2 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 336s
+(3, 5) (4, 4, 4) t1= 2 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 337s
+(3, 5) (4, 4, 6) t1= 2 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 445s
+(3, 6) (4, 4) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 445s
+(3, 6) (4, 4, 4) t1= 1 t2= 3 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 447s
+(4, 4) (4, 4) t1= 0 t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 447s
+(4, 4) (4, 8) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 495s
+(4, 4) (4, 4, 4) t1= 0 t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 495s
+(4, 4) (4, 4, 6) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 651s
+(4, 5) (4, 4) t1= 1 t2= 2 base= 9 R= 10 exact {9: 'SAT-verified', 10: 'UNSAT'} 651s
+(4, 5) (4, 4, 4) t1= 1 t2= 3 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 656s
+(4, 6) (4, 4) t1= 0 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 656s
+(4, 6) (4, 4, 4) t1= 0 t2= 3 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 681s
+(5, 5) (4, 4) t1= 2 t2= 2 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 681s
+(5, 5) (4, 4, 4) t1= 2 t2= 3 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 699s
+(5, 6) (4, 4) t1= 1 t2= 2 base= 11 R= 12 exact {11: 'SAT-verified', 12: 'UNSAT'} 699s
+(6, 6) (4, 4) t1= 0 t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 701s
+done 77 701s

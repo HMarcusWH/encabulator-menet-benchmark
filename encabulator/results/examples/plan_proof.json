@@ -1,0 +1,18 @@
+{
+  "family": "positive-definite",
+  "problem": {
+    "matrix": [
+      [
+        "1"
+      ]
+    ]
+  },
+  "goal": {
+    "type": "positiveDefinite",
+    "matrix": [
+      [
+        "1"
+      ]
+    ]
+  }
+}

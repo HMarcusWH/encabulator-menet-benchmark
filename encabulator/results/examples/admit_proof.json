@@ -1,0 +1,51 @@
+{
+  "proof": {
+    "format": "riemann-encabulator/proof-v1",
+    "conclusion": "positive",
+    "statement": {
+      "type": "positiveDefinite",
+      "matrix": [
+        [
+          "1"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "id": "matrix",
+        "premises": [],
+        "rule": "rationalSymmetricMatrix",
+        "witness": [
+          [
+            "1"
+          ]
+        ]
+      },
+      {
+        "id": "positive",
+        "premises": [
+          "matrix"
+        ],
+        "rule": "positiveByLdl",
+        "witness": {
+          "diagonal": [
+            "1"
+          ],
+          "lower": [
+            [
+              "1"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "goal": {
+    "type": "positiveDefinite",
+    "matrix": [
+      [
+        "1"
+      ]
+    ]
+  }
+}

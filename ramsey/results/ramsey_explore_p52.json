@@ -1,0 +1,1481 @@
+[
+{
+"stars": [
+2
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 4,
+"R": 5,
+"exact": true,
+"status": {
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+8,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 6,
+"R": 7,
+"exact": true,
+"status": {
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 0,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+2
+],
+"nests": [
+4,
+6,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+3
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 5,
+"R": 6,
+"exact": true,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"stars": [
+3
+],
+"nests": [
+4,
+8
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+3
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 7,
+"R": 8,
+"exact": true,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"stars": [
+3
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+3
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 1,
+"t2": 3,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+4
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 6,
+"R": 7,
+"exact": true,
+"status": {
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"stars": [
+4
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+4
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+4
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+4
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 0,
+"t2": 3,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+5
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 7,
+"R": 8,
+"exact": true,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"stars": [
+5
+],
+"nests": [
+4,
+8
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+5
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+5
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+6
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+6
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+6
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 4,
+"R": 5,
+"exact": true,
+"status": {
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+8,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 6,
+"R": 7,
+"exact": true,
+"status": {
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 0,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+2
+],
+"nests": [
+4,
+6,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+3
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 5,
+"R": 6,
+"exact": true,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+3
+],
+"nests": [
+4,
+8
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+3
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 7,
+"R": 8,
+"exact": true,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+3
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+3
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 1,
+"t2": 3,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+4
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 6,
+"R": 7,
+"exact": true,
+"status": {
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+4
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+4
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+4
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+4
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 0,
+"t2": 3,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+5
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 7,
+"R": 8,
+"exact": true,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+5
+],
+"nests": [
+4,
+8
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+5
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+5
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+6
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+6
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+2,
+6
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+3
+],
+"nests": [
+4,
+4
+],
+"t1": 2,
+"t2": 2,
+"base": 6,
+"R": 7,
+"exact": true,
+"status": {
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+3
+],
+"nests": [
+4,
+8
+],
+"t1": 2,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+3
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 2,
+"t2": 3,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+3
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 2,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+3
+],
+"nests": [
+4,
+4,
+8
+],
+"t1": 2,
+"t2": 3,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+4
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 7,
+"R": 8,
+"exact": true,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+4
+],
+"nests": [
+4,
+8
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+4
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+4
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+5
+],
+"nests": [
+4,
+4
+],
+"t1": 2,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+5
+],
+"nests": [
+4,
+8
+],
+"t1": 2,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+5
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 2,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+5
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 2,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+3,
+6
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+4
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 8,
+"R": 9,
+"exact": true,
+"status": {
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+4
+],
+"nests": [
+4,
+8
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+4
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+4
+],
+"nests": [
+4,
+4,
+6
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+5
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 9,
+"R": 10,
+"exact": true,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+5
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 1,
+"t2": 3,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+4,
+6
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 0,
+"t2": 3,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+5,
+5
+],
+"nests": [
+4,
+4
+],
+"t1": 2,
+"t2": 2,
+"base": 10,
+"R": 11,
+"exact": true,
+"status": {
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"stars": [
+5,
+5
+],
+"nests": [
+4,
+4,
+4
+],
+"t1": 2,
+"t2": 3,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"stars": [
+5,
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 1,
+"t2": 2,
+"base": 11,
+"R": 12,
+"exact": true,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"stars": [
+6,
+6
+],
+"nests": [
+4,
+4
+],
+"t1": 0,
+"t2": 2,
+"base": 12,
+"R": 13,
+"exact": true,
+"status": {
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+}
+]

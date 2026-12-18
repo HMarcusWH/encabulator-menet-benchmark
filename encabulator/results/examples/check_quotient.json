@@ -1,0 +1,54 @@
+{
+  "problem": {
+    "kind": "quotient",
+    "dimension": 2,
+    "operators": [
+      [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "3"
+        ]
+      ]
+    ],
+    "outputs": [
+      [
+        "1",
+        "0"
+      ]
+    ]
+  },
+  "evidence": {
+    "problem_sha256": "86dcf4ee9d03d3a986b060678b01d16f72de9a75151917edcd83fbfbe6bf407b",
+    "certificate": {
+      "kind": "quotient",
+      "basis": [
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "origins": [
+        [
+          "output",
+          0
+        ]
+      ],
+      "actions": [
+        [
+          [
+            "2"
+          ]
+        ]
+      ],
+      "output_map": [
+        [
+          "1"
+        ]
+      ]
+    }
+  }
+}

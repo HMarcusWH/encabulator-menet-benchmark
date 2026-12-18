@@ -1,0 +1,4 @@
+# scripts/recheck_offline.py and scripts/count_calls.py need only the Python standard library.
+networkx==3.7          # graph atlas for lie/checker and the Encabulator Lie drivers
+python-sat==1.9.dev27  # CaDiCaL 1.5.3 for ramsey/sat and ramsey/certificates
+Markdown==3.11.4       # report/build_report.py

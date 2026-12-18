@@ -1,0 +1,25 @@
+{
+ "isError": false,
+ "result": {
+  "source": "import Init\nset_option maxHeartbeats 4000000\nset_option linter.unusedSimpArgs false\nset_option linter.unusedVariables false\ntheorem orbit_e22a09281a562cb7f4cb696e (x0 x1 x2 : Nat \u2192 Int)\n    (h0 : \u2200 t, x0 (t+1) = (1 : Int) * (x0 t) + (1 : Int) * (x1 t))\n    (h1 : \u2200 t, x1 (t+1) = (1 : Int) * (x1 t) + (1 : Int) * (x2 t))\n    (h2 : \u2200 t, x2 (t+1) = (1 : Int) * (x2 t))\n    (n : Nat) :\n    (-1 : Int) * ((1 : Int) * (x0 (n+0))) + (3 : Int) * ((1 : Int) * (x0 (n+1))) + (-3 : Int) * ((1 : Int) * (x0 (n+2))) + (1 : Int) * ((1 : Int) * (x0 (n+3))) = 0 := by\n  let f0 := fun t : Nat => (1 : Int) * (x0 t)\n  let f1 := fun t : Nat => (1 : Int) * (x0 t) + (1 : Int) * (x1 t)\n  let f2 := fun t : Nat => (1 : Int) * (x0 t) + (2 : Int) * (x1 t) + (1 : Int) * (x2 t)\n  let f3 := fun t : Nat => (1 : Int) * (x0 t) + (3 : Int) * (x1 t) + (3 : Int) * (x2 t)\n  change (-1 : Int) * (f0 (n+0)) + (3 : Int) * (f0 (n+1)) + (-3 : Int) * (f0 (n+2)) + (1 : Int) * (f0 (n+3)) = 0\n  have e0 (t : Nat) : f0 (t+1) = f1 t := by\n    dsimp only [f0, f1]\n    all_goals simp only [h0, h1, h2]\n    all_goals omega\n  have e1 (t : Nat) : f1 (t+1) = f2 t := by\n    dsimp only [f1, f2]\n    all_goals simp only [h0, h1, h2]\n    all_goals omega\n  have e2 (t : Nat) : f2 (t+1) = f3 t := by\n    dsimp only [f2, f3]\n    all_goals simp only [h0, h1, h2]\n    all_goals omega\n  rw [e0 (n+0)]\n  rw [e0 (n+1), e1 (n+0)]\n  rw [e0 (n+2), e1 (n+1), e2 (n+0)]\n  dsimp only [f0, f1, f2, f3]\n  omega\n#print axioms orbit_e22a09281a562cb7f4cb696e\n",
+  "scope": "all_integer_trajectories",
+  "coefficients": [
+   "1",
+   "-3",
+   "3"
+  ],
+  "status": "verified",
+  "kernel_checked": true,
+  "compiler": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "trust": 0,
+  "source_sha256": {
+   "Recurrence.lean": "bb9241eb8311a68082af324d167eb08af4a65f547ac0fa7c4ae0762c45b3bf27"
+  },
+  "axioms": {
+   "orbit_e22a09281a562cb7f4cb696e": [
+    "propext",
+    "Quot.sound"
+   ]
+  }
+ }
+}

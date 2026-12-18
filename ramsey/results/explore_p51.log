@@ -1,0 +1,13 @@
+(4, 4) t2= 2 base= 4 R= 5 exact {4: 'SAT-verified', 5: 'UNSAT'} 0s
+(4, 8) t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 0s
+(4, 12) t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(8, 8) t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(4, 4, 4) t2= 3 base= 6 R= 7 exact {6: 'SAT-verified', 7: 'UNSAT'} 0s
+(4, 4, 6) t2= 2 base= 8 R= 9 exact {8: 'SAT-verified', 9: 'UNSAT'} 0s
+(4, 4, 8) t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 0s
+(4, 4, 10) t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(4, 6, 8) t2= 2 base= 12 R= 13 exact {12: 'SAT-verified', 13: 'UNSAT'} 0s
+(4, 4, 4, 4) t2= 4 base= 8 R= 8 exact {8: 'UNSAT', 7: 'SAT-verified'} 0s
+(4, 4, 4, 6) t2= 3 base= 10 R= 11 exact {10: 'SAT-verified', 11: 'UNSAT'} 0s
+(4, 4, 4, 4, 4) t2= 5 base= 10 R= 9 exact {10: 'UNSAT', 9: 'UNSAT', 8: 'SAT-verified'} 0s
+done 12 0s

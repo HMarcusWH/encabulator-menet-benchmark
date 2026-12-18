@@ -1,0 +1,6 @@
+_lean/
+third_party/
+lie/lean/_build/
+__pycache__/
+*.olean
+*.ilean

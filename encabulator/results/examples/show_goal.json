@@ -1,0 +1,10 @@
+{
+  "goal": {
+    "type": "positiveDefinite",
+    "matrix": [
+      [
+        "1"
+      ]
+    ]
+  }
+}

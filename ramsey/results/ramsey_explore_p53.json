@@ -1,0 +1,3186 @@
+[
+{
+"group": "cyc",
+"a": 2,
+"cat": "",
+"b": 2,
+"R": 2,
+"exact": true,
+"star_formula": 2,
+"status": {
+"1": "SAT-verified",
+"2": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 2,
+"cat": "",
+"b": 4,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 2,
+"cat": "",
+"b": 6,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 2,
+"cat": "",
+"b": 8,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 3,
+"cat": "U",
+"b": 2,
+"R": 3,
+"exact": true,
+"star_formula": 3,
+"status": {
+"1": "SAT-verified",
+"2": "SAT-verified",
+"3": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 3,
+"cat": "U",
+"b": 4,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 3,
+"cat": "U",
+"b": 6,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 3,
+"cat": "U",
+"b": 8,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UU",
+"b": 2,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UV",
+"b": 2,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "VU",
+"b": 2,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UV",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "VU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UU",
+"b": 6,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UV",
+"b": 6,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "VU",
+"b": 6,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "UV",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 4,
+"cat": "VU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUU",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUV",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UVU",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "VUU",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUV",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UVU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "VUU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUU",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUV",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UVU",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "VUU",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UUV",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "UVU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 5,
+"cat": "VUU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVVU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUUU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUVU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VVUU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVVU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUUU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUVU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VVUU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UUVV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "UVVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 6,
+"cat": "VVUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUVUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VVUUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VVUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUVUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VVUUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUUVV",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UUVVU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUUV",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVUU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "UVVVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUUVU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VUVUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "cyc",
+"a": 7,
+"cat": "VVUUU",
+"b": 8,
+"R": 13,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "SAT-verified",
+"13": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 2,
+"cat": "",
+"b": 2,
+"R": 2,
+"exact": true,
+"star_formula": 2,
+"status": {
+"1": "SAT-verified",
+"2": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 2,
+"cat": "",
+"b": 4,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 2,
+"cat": "",
+"b": 6,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 2,
+"cat": "",
+"b": 8,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 3,
+"cat": "U",
+"b": 2,
+"R": 3,
+"exact": true,
+"star_formula": 3,
+"status": {
+"1": "SAT-verified",
+"2": "SAT-verified",
+"3": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 3,
+"cat": "U",
+"b": 4,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 3,
+"cat": "U",
+"b": 6,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 3,
+"cat": "U",
+"b": 8,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UU",
+"b": 2,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UV",
+"b": 2,
+"R": 4,
+"exact": true,
+"star_formula": 4,
+"status": {
+"2": "SAT-verified",
+"3": "SAT-verified",
+"4": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UV",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UU",
+"b": 6,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UV",
+"b": 6,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 4,
+"cat": "UV",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUU",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUV",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UVU",
+"b": 2,
+"R": 5,
+"exact": true,
+"star_formula": 5,
+"status": {
+"3": "SAT-verified",
+"4": "SAT-verified",
+"5": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUV",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UVU",
+"b": 4,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUU",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUV",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UVU",
+"b": 6,
+"R": 9,
+"exact": true,
+"star_formula": 9,
+"status": {
+"7": "SAT-verified",
+"8": "SAT-verified",
+"9": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UUV",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 5,
+"cat": "UVU",
+"b": 8,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVUV",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVVU",
+"b": 2,
+"R": 6,
+"exact": true,
+"star_formula": 6,
+"status": {
+"4": "SAT-verified",
+"5": "SAT-verified",
+"6": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"6": "SAT-verified",
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVUV",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVVU",
+"b": 6,
+"R": 10,
+"exact": true,
+"star_formula": 10,
+"status": {
+"8": "SAT-verified",
+"9": "SAT-verified",
+"10": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UUVV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 6,
+"cat": "UVVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"10": "SAT-verified",
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUUV",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVVVU",
+"b": 2,
+"R": 7,
+"exact": true,
+"star_formula": 7,
+"status": {
+"5": "SAT-verified",
+"6": "SAT-verified",
+"7": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUUV",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVVVU",
+"b": 4,
+"R": 8,
+"exact": true,
+"star_formula": 8,
+"status": {
+"7": "SAT-verified",
+"8": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUUV",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVVVU",
+"b": 6,
+"R": 11,
+"exact": true,
+"star_formula": 11,
+"status": {
+"9": "SAT-verified",
+"10": "SAT-verified",
+"11": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUUVV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UUVVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUUV",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVUVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+},
+{
+"group": "dih",
+"a": 7,
+"cat": "UVVVU",
+"b": 8,
+"R": 12,
+"exact": true,
+"star_formula": 12,
+"status": {
+"11": "SAT-verified",
+"12": "UNSAT"
+}
+}
+]

@@ -1,0 +1,120 @@
+{
+ "graphs": 52,
+ "calls": {
+  "core_linear": 428,
+  "lattice_smith": 998,
+  "build_goal": 550,
+  "plan_proof": 550,
+  "verify_proof": 550,
+  "lean_export": 550,
+  "core_witness_check": 45
+ },
+ "dimension_mismatches": [],
+ "torsion_patterns": {
+  "QCent [2, 2]": 13,
+  "QCent [2, 2, 2, 2]": 4,
+  "QCent [2, 2, 2]": 3,
+  "QCent [2]": 7
+ },
+ "qcent_torsion_equals_leaves": true,
+ "torsion_ops": [
+  "QCent"
+ ],
+ "functionals": {
+  "total": 550,
+  "established": 550,
+  "char_free": 530,
+  "not_char_free": 20,
+  "char_p_counterexamples_rechecked": 20
+ },
+ "non_char_free_claims_sample": [
+  [
+   "atlas3",
+   "QCent",
+   "A[0][1] = 0 (v0 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ],
+  [
+   "atlas3",
+   "QCent",
+   "A[1][0] = 0 (v1 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ],
+  [
+   "atlas5",
+   "QCent",
+   "A[1][2] = 0 (v1 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ],
+  [
+   "atlas5",
+   "QCent",
+   "A[2][1] = 0 (v2 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ],
+  [
+   "atlas6",
+   "QCent",
+   "A[1][0] = 0 (v1 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ],
+  [
+   "atlas6",
+   "QCent",
+   "A[2][0] = 0 (v2 not isolated)",
+   2,
+   {
+    "2": true
+   }
+  ]
+ ],
+ "non_char_free_all_leaf_entries": true,
+ "basis": {
+  "checked": 45,
+  "ok": 45
+ },
+ "lean_exports_lie": {
+  "compiled": 550,
+  "ok": 550,
+  "axioms": {
+   "[propext, Classical.choice, Quot.sound]": 550
+  },
+  "mean_seconds": 3.8
+ },
+ "lean_exports_ramsey": {
+  "compiled": 120,
+  "ok": 120,
+  "axioms": {
+   "[propext, Classical.choice, Quot.sound]": 120
+  },
+  "mean_seconds": 4.0
+ },
+ "lean_exports_ramsey_feasible": {
+  "compiled": 16,
+  "ok": 16,
+  "axioms": {
+   "[propext, Classical.choice, Quot.sound]": 16
+  },
+  "mean_seconds": 3.9
+ },
+ "connectivity": {
+  "graphs": 33,
+  "connected": 30,
+  "all_consistent": true
+ }
+}

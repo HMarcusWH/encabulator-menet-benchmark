@@ -1,0 +1,17 @@
+{
+  "expression": {
+    "predicate": "positiveDefinite",
+    "arguments": {
+      "matrix": {
+        "type": "matrix",
+        "rows": 1,
+        "columns": 1,
+        "entries": [
+          [
+            "1"
+          ]
+        ]
+      }
+    }
+  }
+}
